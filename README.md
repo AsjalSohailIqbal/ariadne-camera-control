@@ -1,12 +1,12 @@
-# Ariadne Camera Control
+# Ariadne Sensor Control
 
-A basic Rust prototype for the camera control system of **Project Ariadne**, an autonomous post-earthquake exploration and rescue robot.
+A basic Rust prototype for the sensor control system of **Project Ariadne**, an autonomous post-earthquake exploration and rescue robot.
 
 ## Overview
 
-This program provides a simple command-line interface for controlling the camera's logical **pan** and **tilt** position.
+This program provides a simple command-line interface for controlling the sensor's logical **pan** and **tilt** position.
 
-The camera starts at the center position:
+The sensor starts at the center position:
 
 ```text
 (0, 0)
@@ -20,7 +20,7 @@ The first coordinate represents **pan**, while the second represents **tilt**.
 | ----- | ------------- |
 | 1     | Pan Left      |
 | 2     | Pan Right     |
-| 3     | Center Camera |
+| 3     | Center sensor |
 | 4     | Tilt Up       |
 | 5     | Tilt Down     |
 | 6     | End Program   |
@@ -49,8 +49,8 @@ For example:
 
 * Receives user commands through terminal input.
 * Processes commands using Rust `match`.
-* Tracks the camera's pan and tilt position.
-* Allows the camera to be returned to `(0,0)`.
+* Tracks the sensor's pan and tilt position.
+* Allows the sensor to be returned to `(0,0)`.
 * Displays the updated position after each command.
 * Handles invalid inputs.
 * Allows the program to be safely terminated.
@@ -59,7 +59,7 @@ For example:
 
 This is currently a **software-level prototype**.
 
-The program does not directly control physical servos or motors. The logical pan/tilt commands are intended to provide an interface that can later be connected to the camera's hardware control system by the CS/EE team.
+The program does not directly control physical servos or motors. The logical pan/tilt commands are intended to provide an interface that can later be connected to the sensor's hardware control system by the CS/EE team.
 
 A future implementation can map the software coordinates to the appropriate servo angles, PWM signals, or communication protocol.
 
